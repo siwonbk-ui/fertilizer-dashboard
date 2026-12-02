@@ -30,16 +30,16 @@ window.COMTRADE_DATA = {
         "flow": "X"
       },
       "ID": {
-        "price": 413.81,
-        "period": "202607",
-        "periodLabel": "ก.ค. 69",
-        "volumeKt": 94,
+        "price": 409.5,
+        "period": "202609",
+        "periodLabel": "ก.ย. 69",
+        "volumeKt": 110,
         "flow": "X"
       },
       "CN": {
         "price": null,
         "noData": true,
-        "reason": "lowVolume",
+        "reason": "noReport",
         "flow": "X"
       }
     },
@@ -72,14 +72,13 @@ window.COMTRADE_DATA = {
       "ID": {
         "price": null,
         "noData": true,
-        "reason": "noReport",
+        "reason": "lowVolume",
         "flow": "X"
       },
       "CN": {
-        "price": 606.49,
-        "period": "202412",
-        "periodLabel": "ธ.ค. 67",
-        "volumeKt": 213,
+        "price": null,
+        "noData": true,
+        "reason": "noReport",
         "flow": "X"
       }
     },
@@ -118,7 +117,7 @@ window.COMTRADE_DATA = {
       "CN": {
         "price": null,
         "noData": true,
-        "reason": "lowVolume",
+        "reason": "noReport",
         "flow": "X"
       }
     },
@@ -154,10 +153,9 @@ window.COMTRADE_DATA = {
         "flow": "X"
       },
       "CN": {
-        "price": 228.17,
-        "period": "202412",
-        "periodLabel": "ธ.ค. 67",
-        "volumeKt": 13,
+        "price": null,
+        "noData": true,
+        "reason": "noReport",
         "flow": "X"
       }
     }
@@ -167,8 +165,8 @@ window.COMTRADE_DATA = {
     "sourceUrl": "https://comtradeplus.un.org",
     "method": "unit value = primaryValue / netWeight (USD per metric ton), World aggregate, monthly",
     "note": "ราคา = มูลค่าการค้า ÷ น้ำหนัก ของ \"เดือนล่าสุดที่แต่ละประเทศมีข้อมูล\" · ไทย=ราคานำเข้า, อื่นๆ=ราคาส่งออก FOB · แต่ละประเทศอาจคนละเดือน (Comtrade เป็นข้อมูลศุลกากรย้อนหลัง)",
-    "newestPeriod": "ก.ค. 69",
-    "oldestPeriod": "ธ.ค. 67",
+    "newestPeriod": "ก.ย. 69",
+    "oldestPeriod": "เม.ย. 69",
     "fertNames": {
       "urea": "ยูเรีย 46-0-0",
       "dap": "ฟอสเฟต (DAP 18-46-0)",
